@@ -1,6 +1,6 @@
 # The Multidimensional Dream Hypothesis: A Comprehensive Synthesis of Quantum Mechanics, Neuroscience, String Theory, and Transpersonal Psychology
 
-Author: SAMUELSON G
+**Author:** SAMUELSON G
 
 [![DOI](https://img.shields.io/badge/DOI%20ResearchGate-10.13140/RG.2.2.15232.39687-blue)](https://doi.org/10.13140/RG.2.2.15232.39687)  
 [![Zenodo](https://img.shields.io/badge/Zenodo-blue)](https://zenodo.org/records/20142276)     
